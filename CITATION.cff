@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this software, cite this repository and the primary literature."
+title: "Einstein Unified Field Research"
+version: 0.1.0
+date-released: 2026-11-30
+type: software
+license: MIT
